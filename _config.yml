@@ -1,0 +1,46 @@
+title: Hieu Dinh
+title_separator: "·"
+name: Hieu Dinh
+description: Hieu Dinh develops efficient electronic structure methods for condensed-phase systems in the Lee Group at Harvard University.
+url: https://hieudinh112.github.io
+baseurl: ""
+repository: hieudinh112/hieudinh112.github.io
+locale: en-US
+timezone: America/New_York
+
+# The last Academic Pages revision before the theme moved from the
+# GitHub Pages branch builder's Jekyll 3 series to Jekyll 4.
+remote_theme: academicpages/academicpages.github.io@a962ac052faf0679e7ce551fdcb6ea1b968a8ea6
+site_theme: default
+plugins:
+  - jekyll-remote-theme
+  - jekyll-sitemap
+
+author:
+  name: Hieu Dinh
+  avatar: lattice.svg
+  bio: Ph.D. student in Chemistry and Chemical Biology
+  location: Cambridge, Massachusetts
+  employer: Harvard University
+  email: hieudinh@g.harvard.edu
+  googlescholar: "https://scholar.google.com/citations?user=7Ek0Z5IAAAAJ&hl=en"
+  orcid: https://orcid.org/0000-0003-1216-1234
+  github: hieudinh112
+  pubmed:
+  bluesky:
+
+cv_url: "mailto:hieudinh@g.harvard.edu?subject=CV%20request"
+include: [_pages]
+exclude: [README.md, Gemfile, Gemfile.lock, LICENSE-Academic-Pages, vendor]
+markdown: kramdown
+collections:
+  publications:
+    output: true
+    permalink: /publications/:name/
+defaults:
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: publication
+      author_profile: true
