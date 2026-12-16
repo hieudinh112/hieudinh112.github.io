@@ -1,0 +1,36 @@
+name: Preview the academic website
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with the GitHub Pages renderer
+        uses: actions/jekyll-build-pages@v1
+      - name: Check pages and bibliography
+        run: |
+          set -eu
+          test -s _site/index.html
+          test -s _site/research/index.html
+          test -s _site/cv/index.html
+          test -s _site/publications/index.html
+          test -s _site/assets/css/main.css
+          test -s _site/assets/css/fontawesome.css
+          test -s _site/assets/js/main.min.js
+          test -s _site/images/lattice.svg
+          for entry in _publications/*.md; do
+            key=$(basename "$entry" .md)
+            test -s "_site/publications/$key/index.html"
+            grep -Fq "{$key," _site/publications.bib
+            grep -Fq "/publications/$key/" _site/publications/index.html
+          done
+      - name: Save the rendered website for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: academic-pages-preview
+          path: _site/

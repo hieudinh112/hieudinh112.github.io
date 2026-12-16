@@ -1,21 +1,19 @@
-# Hieu Dinh — Research website
+# Hieu Dinh’s academic website
 
-Personal research website for Hieu Dinh, a Ph.D. student in Chemistry and Chemical Biology at Harvard University.
+[hieudinh112.github.io](https://hieudinh112.github.io/) uses the Academic Pages Jekyll theme. The pinned theme revision in `_config.yml` supports GitHub Pages’ built-in branch deployment.
 
-Website: https://hieudinh112.github.io/
+## Editing the site
 
-## Files
+- Edit the biography in `_pages/about.md`, research in `_pages/research.md`, and education in `_pages/cv.md`.
+- Edit the sidebar, email, academic profiles, and CV link in `_config.yml`.
+- Add or edit a Markdown file in `_publications/` for each work. Use the author order and equal-contribution marks as they should appear. The `position` property controls display order. Use a smaller number to place a work first. The topic can be `methods`, `reviews`, or `applications`.
+- Each entry’s `bibtex` block supplies both the individual citation and the downloadable bibliography. The homepage shows the first three works.
+- The existing CV link opens an email request. To publish a CV later, add a PDF to the repository and update the link and its label in the CV page.
 
-- `index.html`: complete website, including styles, scripts, and inline illustrations.
-- `publications.bib`: downloadable publication bibliography.
-- `.nojekyll`: serves the files directly on GitHub Pages.
+## Preview and publication
 
-## Editing
+For a local preview, run `bundle install` followed by `bundle exec jekyll serve`. Open the local address printed by Jekyll.
 
-Edit the biography, research sections, links, and publication articles directly in `index.html`. Keep `publications.bib` synchronized with the citations in the page. There is no build step or external dependency.
+GitHub Pages builds the site from the root of `main`. The homepage accepts the original `/#publications` and `/#research` links.
 
-To add a CV, upload `cv.pdf` to the repository root and set `const CV_URL = './cv.pdf';` in `index.html`. Until then, the CV links open an email request.
-
-## GitHub Pages
-
-In Settings → Pages, select Deploy from a branch, choose `main` and `/(root)`, and save.
+The theme is [Academic Pages](https://github.com/academicpages/academicpages.github.io), derived from Minimal Mistakes. Its license is in `LICENSE-Academic-Pages`.

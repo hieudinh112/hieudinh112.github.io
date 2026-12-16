@@ -1,0 +1,20 @@
+{% assign work = include.paper %}
+<article class="paper-entry" data-topic="{{ work.topic }}" data-year="{{ work.year }}">
+  {% if include.show_title %}
+    <h3 class="archive__item-title"><a href="{{ work.url | relative_url }}">{{ work.title | escape }}</a></h3>
+  {% endif %}
+  <p class="paper-authors">{{ work.authors | escape | replace: 'Hieu Q. Dinh', '<strong>Hieu Q. Dinh</strong>' }}</p>
+  <p class="paper-venue"><em>{{ work.venue | escape }}</em></p>
+  <p class="paper-summary">{{ work.description | escape }}</p>
+  <p class="paper-topics">{{ work.kind }} &middot; {{ work.keywords }}</p>
+  <div class="paper-links">
+    <a href="{{ work.paperurl }}">{% if work.kind == 'Preprint' %}Preprint{% else %}Paper{% endif %}</a>
+    {% if work.preprinturl %}<a href="{{ work.preprinturl }}">arXiv</a>{% endif %}
+    <details class="paper-citation">
+      <summary>BibTeX</summary>
+      <pre><code>{{ work.bibtex | escape }}</code></pre>
+      <button type="button" class="copy-citation" aria-label="Copy citation for {{ work.title | escape }}" hidden>Copy citation</button>
+      <span class="copy-status" role="status"></span>
+    </details>
+  </div>
+</article>

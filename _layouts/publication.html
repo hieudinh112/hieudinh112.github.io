@@ -1,0 +1,7 @@
+---
+layout: archive
+---
+{% include paper.html paper=page %}
+{% if page.authors contains '*' %}<p class="contribution-note">* Equal contribution.</p>{% endif %}
+{{ content }}
+<p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
