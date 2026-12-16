@@ -1,11 +1,32 @@
+% Publications of Hieu Q. Dinh
+%
+% The Publications section of index.html is built from this file when the page loads.
+% To add a paper, add an entry here; nothing in index.html needs to change.
+% Entries are listed newest year first; within a year they keep this file's order.
+%
+% Standard BibTeX fields (title, author, journal, year, volume, pages, doi, eprint ...)
+% are shown on the page and in the "BibTeX" box. These extra fields only control how
+% the page shows a paper, and are left out of the BibTeX that readers copy:
+%   kind    = label above the title, e.g. {Research article}, {Review}, {Preprint}
+%   topic   = filter button it belongs to: methods, reviews or applications
+%   summary = one-sentence description under the venue
+%   tags    = short keywords, separated by " · "
+%   equal   = authors with equal contribution (marked *), separated by " and "
+%   hide    = {true} keeps the entry in the file but off the page
+
 @article{zhang2026afqmc,
   title = {{Ab Initio Auxiliary-Field Quantum Monte Carlo in the Thermodynamic Limit}},
   author = {Jinghong Zhang and Meng-Fu Chen and Adam Rettig and Tong Jiang and Paul J. Robinson and Hieu Q. Dinh and Anton Z. Ni and Joonho Lee},
   year = {2026},
   journal = {Physical Review X},
   volume = {16},
+  number = {3},
   pages = {031044},
-  doi = {10.1103/dtly-b2lp}
+  doi = {10.1103/dtly-b2lp},
+  kind = {Research article},
+  topic = {methods},
+  summary = {Tensor hypercontraction and k-point symmetry make many-body simulations of solids more computationally accessible.},
+  tags = {AFQMC · Tensor hypercontraction}
 }
 
 @misc{robinson2026nonbonded,
@@ -14,7 +35,11 @@
   year = {2026},
   eprint = {2605.15381},
   archivePrefix = {arXiv},
-  url = {https://arxiv.org/abs/2605.15381}
+  url = {https://arxiv.org/abs/2605.15381},
+  kind = {Preprint},
+  topic = {applications},
+  summary = {Energy decomposition connects interactions in molecular crystals, layered materials, and perovskite heterostructures to chemical mechanisms.},
+  tags = {Energy decomposition · Materials}
 }
 
 @article{dinh2026coulomb,
@@ -23,10 +48,16 @@
   year = {2026},
   journal = {The Journal of Chemical Physics},
   volume = {164},
+  number = {5},
   pages = {054110},
   doi = {10.1063/5.0303084},
   eprint = {2509.16460},
-  archivePrefix = {arXiv}
+  archivePrefix = {arXiv},
+  kind = {Research article},
+  topic = {methods},
+  summary = {An efficient all-electron Coulomb algorithm combines Ewald summation, Gaussian density fitting, and integral-direct plane-wave density fitting.},
+  tags = {Periodic DFT · Coulomb algorithms},
+  equal = {Hieu Q. Dinh and Adam Rettig}
 }
 
 @article{chen2025regularized,
@@ -35,19 +66,32 @@
   year = {2025},
   journal = {The Journal of Physical Chemistry Letters},
   volume = {16},
+  number = {44},
   pages = {11373--11381},
   doi = {10.1021/acs.jpclett.5c02731},
   eprint = {2508.15744},
-  archivePrefix = {arXiv}
+  archivePrefix = {arXiv},
+  kind = {Research article},
+  topic = {methods},
+  summary = {Assessing regularized second-order perturbation theories for metals, semiconductors, molecular crystals, and rare-gas solids.},
+  tags = {Electron correlation · Perturbation theory}
 }
 
 @incollection{dinh2025screening,
   title = {{Distance-based screening of short-range integrals for periodic systems in Q-Chem}},
   author = {Hieu Q. Dinh and Adam Rettig and Xintian Feng and Joonho Lee},
   year = {2025},
-  booktitle = {Advances in Quantum Chemistry},
+  booktitle = {Recent Developments of Molecular Electronic Structure Theory},
+  series = {Advances in Quantum Chemistry},
+  volume = {91},
+  pages = {139--168},
   publisher = {Academic Press},
-  doi = {10.1016/bs.aiq.2025.03.008}
+  doi = {10.1016/bs.aiq.2025.03.008},
+  kind = {Book chapter},
+  topic = {methods},
+  summary = {Distance-dependent screening reduces the cost of short-range three-center integrals in periodic Gaussian-basis calculations.},
+  tags = {Integral screening · Scientific software},
+  equal = {Hieu Q. Dinh and Adam Rettig}
 }
 
 @article{jiang2025hilbert,
@@ -56,10 +100,16 @@
   year = {2025},
   journal = {Chemical Reviews},
   volume = {125},
+  number = {9},
   pages = {4569--4602},
   doi = {10.1021/acs.chemrev.4c00508},
   eprint = {2407.11672},
-  archivePrefix = {arXiv}
+  archivePrefix = {arXiv},
+  kind = {Review},
+  topic = {reviews},
+  summary = {A review of quantum algorithms for sampling, equilibrium properties, and dynamics in computational chemistry.},
+  tags = {Quantum computing · Sampling},
+  equal = {Tong Jiang and Jinghong Zhang and Moritz K. A. Baumgarten}
 }
 
 @article{robinson2025condensed,
@@ -68,10 +118,31 @@
   year = {2025},
   journal = {WIREs Computational Molecular Science},
   volume = {15},
+  number = {1},
   pages = {e70005},
   doi = {10.1002/wcms.70005},
   eprint = {2403.13207},
-  archivePrefix = {arXiv}
+  archivePrefix = {arXiv},
+  kind = {Focus article},
+  topic = {reviews},
+  summary = {A molecular quantum chemistry perspective on periodic integrals, hybrid density functionals, correlated methods, and lattice dynamics.},
+  tags = {Periodic methods · Perspective},
+  equal = {Paul J. Robinson and Adam Rettig and Hieu Q. Dinh and Meng-Fu Chen}
+}
+
+@article{toh2023blockades,
+  title = {{The Role of Ionic Blockades in Controlling the Efficiency of Energy Recovery in Forward Bias Bipolar Membranes}},
+  author = {Wei Lun Toh and Hieu Q. Dinh and An T. Chu and Ethan R. Sauv{\'e} and Yogesh Surendranath},
+  year = {2023},
+  journal = {Nature Energy},
+  volume = {8},
+  number = {12},
+  pages = {1405--1416},
+  doi = {10.1038/s41560-023-01404-7},
+  kind = {Research article},
+  topic = {applications},
+  summary = {Ionic blockades in bipolar membranes operated under forward bias control how efficiently energy is recovered.},
+  tags = {Electrochemistry · Membranes}
 }
 
 @article{dinh2023membranes,
@@ -80,6 +151,40 @@
   year = {2023},
   journal = {ACS Applied Materials \& Interfaces},
   volume = {15},
+  number = {3},
   pages = {4001--4010},
-  doi = {10.1021/acsami.2c18685}
+  doi = {10.1021/acsami.2c18685},
+  kind = {Research article},
+  topic = {applications},
+  summary = {Investigating how weak acid/base electrolytes affect ion transport and the efficiency of bipolar membranes.},
+  tags = {Electrochemistry · Membranes}
+}
+
+@article{toh2023forwardbias,
+  title = {{Forward Bias Polarization of Bipolar Membranes Is Controlled by Acid-Base Equilibria and Electrolyte Exchange Rates}},
+  author = {Wei Lun Toh and Hieu Q. Dinh and An T. Chu and Yogesh Surendranath},
+  year = {2023},
+  journal = {ECS Meeting Abstracts},
+  volume = {MA2023-01},
+  number = {1},
+  pages = {452},
+  doi = {10.1149/MA2023-011452mtgabs},
+  kind = {Meeting abstract},
+  topic = {applications},
+  summary = {Acid-base equilibria and electrolyte exchange rates set the forward-bias polarization of bipolar membranes.},
+  tags = {Electrochemistry · Membranes}
+}
+
+@inproceedings{nguyen2021tagsnp,
+  title = {{A Comprehensive Imputation-Based Evaluation of Tag SNP Selection Strategies}},
+  author = {Dat Thanh Nguyen and Hieu Quang Dinh and Giang Minh Vu and Duong Thuy Nguyen and Nam Sy Vo},
+  year = {2021},
+  booktitle = {2021 13th International Conference on Knowledge and Systems Engineering (KSE)},
+  pages = {1--6},
+  publisher = {IEEE},
+  doi = {10.1109/KSE53942.2021.9648614},
+  kind = {Conference paper},
+  topic = {applications},
+  summary = {An imputation-based comparison of strategies for choosing tag SNPs in genotyping studies.},
+  tags = {Bioinformatics · Genomics}
 }
