@@ -1,21 +1,46 @@
-# Hieu Dinh — Research website
+# Hieu Dinh — research website
 
-Personal research website for Hieu Dinh, a Ph.D. student in Chemistry and Chemical Biology at Harvard University.
+Source for https://hieudinh112.github.io/, built with [al-folio](https://github.com/alshedivat/al-folio) (Jekyll).
 
-Website: https://hieudinh112.github.io/
+## Where things live
 
-## Files
+| What                                                                       | File                       |
+| -------------------------------------------------------------------------- | -------------------------- |
+| Publications (Publications page and the selected papers on the About page) | `_bibliography/papers.bib` |
+| Bio and research summary                                                   | `_pages/about.md`          |
+| CV page                                                                    | `_data/cv.yml`             |
+| Email, Google Scholar, ORCID, GitHub links                                 | `_data/socials.yml`        |
+| Site name, URL and features                                                | `_config.yml`              |
 
-- `index.html`: complete website, including styles, scripts, and inline illustrations.
-- `publications.bib`: downloadable publication bibliography.
-- `.nojekyll`: serves the files directly on GitHub Pages.
+### Adding a paper
 
-## Editing
+Add a BibTeX entry to `_bibliography/papers.bib` and push. Useful extra fields:
 
-Edit the biography, research sections, links, and publication articles directly in `index.html`. Keep `publications.bib` synchronized with the citations in the page. There is no build step or external dependency.
+- `abbr = {JCP}`: the badge next to the paper
+- `selected = {true}`: also show it on the About page
+- `bibtex_show = {true}`: show a Bib button
+- `arxiv = {2509.16460}`, `doi = {...}`, `pdf = {file.pdf}` (from `assets/pdf/`): link buttons
+- Put `*` after a last name (`Dinh*, Hieu Q.`) and add `annotation = {* Equal contribution}` for equal contribution
 
-To add a CV, upload `cv.pdf` to the repository root and set `const CV_URL = './cv.pdf';` in `index.html`. Until then, the CV links open an email request.
+### Photo and CV PDF
 
-## GitHub Pages
+- Photo: add `assets/img/prof_pic.jpg` and set `image: prof_pic.jpg` in `_pages/about.md`.
+- CV PDF: add `assets/pdf/cv.pdf` and set `cv_pdf: /assets/pdf/cv.pdf` in `_pages/cv.md` (and uncomment it in `_data/socials.yml`).
 
-In Settings → Pages, select Deploy from a branch, choose `main` and `/(root)`, and save.
+## Deployment
+
+Every push to `main` runs the **Deploy site** workflow, which builds the site into the `gh-pages` branch.
+
+One-time setup:
+
+1. Settings → Actions → General → Workflow permissions: **Read and write permissions**.
+2. Settings → Pages → Build and deployment: **Deploy from a branch**, branch **gh-pages**, folder **/(root)**.
+
+## Running locally
+
+```bash
+bundle install
+bundle exec jekyll serve   # http://localhost:4000/
+```
+
+See `docs/` for al-folio's full documentation.

@@ -1,0 +1,178 @@
+cv:
+  name: Hieu Q. Dinh
+  label: Ph.D. Student, Chemistry and Chemical Biology
+  email: hieudinh@g.harvard.edu
+  location: Cambridge, MA
+  image: ""
+  summary: Ph.D. student in the Lee Group at Harvard University, developing efficient electronic structure methods for molecules and materials in the condensed phase.
+
+  social_networks:
+    - network: GitHub
+      username: hieudinh112
+    - network: ORCID
+      username: 0000-0003-1216-1234
+    - network: Google Scholar
+      username: 7Ek0Z5IAAAAJ
+
+  sections:
+    Education:
+      - institution: Harvard University
+        location: Cambridge, MA
+        url: https://www.harvard.edu/
+        area: Chemistry and Chemical Biology
+        studyType: Ph.D.
+        start_date: 2022-12
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Joonho Lee"
+
+      - institution: Massachusetts Institute of Technology
+        location: Cambridge, MA
+        url: https://www.mit.edu/
+        studyType: B.S.
+        date: 2022
+        highlights:
+          - "Undergraduate research with Prof. Yogesh Surendranath"
+
+    Experience:
+      - company: Lee Group, Harvard University
+        position: Graduate Researcher
+        location: Cambridge, MA
+        start_date: 2022-12
+        end_date: present
+        summary: Efficient electronic structure algorithms for condensed-phase systems.
+        highlights:
+          - Periodic exact exchange with Gaussian basis sets and tensor factorizations
+          - All-electron Coulomb and integral algorithms for periodic systems
+          - Many-body methods and energy decomposition for solids
+
+      - company: Surendranath Group, MIT
+        position: Undergraduate Researcher
+        location: Cambridge, MA
+        date: 2022
+        summary: Electrochemical systems, including ion transport and efficiency in bipolar membranes.
+
+    Publications:
+      - title: "Ab Initio Auxiliary-Field Quantum Monte Carlo in the Thermodynamic Limit"
+        authors:
+          - "Jinghong Zhang"
+          - "Meng-Fu Chen"
+          - "Adam Rettig"
+          - "Tong Jiang"
+          - "Paul J. Robinson"
+          - "Hieu Q. Dinh"
+          - "Anton Z. Ni"
+          - "Joonho Lee"
+        publisher: "Physical Review X"
+        releaseDate: 2026
+        url: https://doi.org/10.1103/dtly-b2lp
+
+      - title: "Chemical Origins of Non-Bonded Interactions Within and Between Solids"
+        authors:
+          - "Paul J. Robinson"
+          - "Adam Rettig"
+          - "Hieu Q. Dinh"
+          - "Anton Z. Ni"
+          - "Joonho Lee"
+        publisher: "arXiv preprint arXiv:2605.15381"
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2605.15381
+
+      - title: "Efficient All-Electron Periodic Fourier-Transformed Coulomb Method"
+        authors:
+          - "Hieu Q. Dinh"
+          - "Adam Rettig"
+          - "Xintian Feng"
+          - "Joonho Lee"
+        publisher: "The Journal of Chemical Physics"
+        releaseDate: 2026
+        url: https://doi.org/10.1063/5.0303084
+
+      - title: "Walking through Hilbert Space with Quantum Computers"
+        authors:
+          - "Tong Jiang"
+          - "Jinghong Zhang"
+          - "Moritz K. A. Baumgarten"
+          - "Meng-Fu Chen"
+          - "Hieu Q. Dinh"
+          - "Aadithya Ganeshram"
+          - "Nishad Maskara"
+          - "Anton Ni"
+          - "Joonho Lee"
+        publisher: "Chemical Reviews"
+        releaseDate: 2025
+        url: https://doi.org/10.1021/acs.chemrev.4c00508
+
+      - title: "Regularized Perturbation Theory for Ab Initio Solids"
+        authors:
+          - "Meng-Fu Chen"
+          - "Jinghong Zhang"
+          - "Hieu Q. Dinh"
+          - "Adam Rettig"
+          - "Joonho Lee"
+        publisher: "The Journal of Physical Chemistry Letters"
+        releaseDate: 2025
+        url: https://doi.org/10.1021/acs.jpclett.5c02731
+
+      - title: "Distance-Based Screening of Short-Range Integrals for Periodic Systems in Q-Chem"
+        authors:
+          - "Hieu Q. Dinh"
+          - "Adam Rettig"
+          - "Xintian Feng"
+          - "Joonho Lee"
+        publisher: "Advances in Quantum Chemistry"
+        releaseDate: 2025
+        url: https://doi.org/10.1016/bs.aiq.2025.03.008
+
+      - title: "Condensed-Phase Quantum Chemistry"
+        authors:
+          - "Paul J. Robinson"
+          - "Adam Rettig"
+          - "Hieu Q. Dinh"
+          - "Meng-Fu Chen"
+          - "Joonho Lee"
+        publisher: "WIREs Computational Molecular Science"
+        releaseDate: 2025
+        url: https://doi.org/10.1002/wcms.70005
+
+      - title: "The Role of Ionic Blockades in Controlling the Efficiency of Energy Recovery in Forward Bias Bipolar Membranes"
+        authors:
+          - "Wei Lun Toh"
+          - "Hieu Q. Dinh"
+          - "An T. Chu"
+          - "Ethan R. Sauvé"
+          - "Yogesh Surendranath"
+        publisher: "Nature Energy"
+        releaseDate: 2023
+        url: https://doi.org/10.1038/s41560-023-01404-7
+
+      - title: "Neutralization Short-Circuiting with Weak Electrolytes Erodes the Efficiency of Bipolar Membranes"
+        authors:
+          - "Hieu Q. Dinh"
+          - "Wei Lun Toh"
+          - "An T. Chu"
+          - "Yogesh Surendranath"
+        publisher: "ACS Applied Materials & Interfaces"
+        releaseDate: 2023
+        url: https://doi.org/10.1021/acsami.2c18685
+
+      - title: "Forward Bias Polarization of Bipolar Membranes Is Controlled by Acid-Base Equilibria and Electrolyte Exchange Rates"
+        authors:
+          - "Wei Lun Toh"
+          - "Hieu Q. Dinh"
+          - "An T. Chu"
+          - "Yogesh Surendranath"
+        publisher: "ECS Meeting Abstracts"
+        releaseDate: 2023
+        url: https://doi.org/10.1149/MA2023-011452mtgabs
+
+      - title: "A Comprehensive Imputation-Based Evaluation of Tag SNP Selection Strategies"
+        authors:
+          - "Dat Thanh Nguyen"
+          - "Hieu Quang Dinh"
+          - "Giang Minh Vu"
+          - "Duong Thuy Nguyen"
+          - "Nam Sy Vo"
+        publisher: "2021 13th International Conference on Knowledge and Systems Engineering (KSE)"
+        releaseDate: 2021
+        url: https://doi.org/10.1109/KSE53942.2021.9648614
