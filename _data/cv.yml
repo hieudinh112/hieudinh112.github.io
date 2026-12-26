@@ -53,6 +53,46 @@ cv:
         summary: Electrochemical systems, including ion transport and efficiency in bipolar membranes.
 
     Publications:
+      - title: "Fast All-Electron Periodic Exact Exchange via Dual-Grid Tensor Hypercontraction"
+        authors:
+          - "Hieu Q. Dinh"
+          - "Anton Z. Ni"
+          - "Jinghong Zhang"
+          - "Meng-Fu Chen"
+          - "Joonho Lee"
+        publisher: "arXiv preprint arXiv:2612.25600"
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2612.25600
+
+      - title: "Expanding the Q-Chem Universe: Multifaceted Advances in Structure Theory and Simulation for Molecules and Materials in Q-Chem 7"
+        authors:
+          - "Xintian Feng"
+          - "Adam Rettig"
+          - "Jagna Witek"
+          - "Kaushik D. Nanda"
+          - "Kuan-Yu Liu"
+          - "Zhenling Wang"
+          - "Xiao Liu"
+          - "Jiashu Liang"
+          - "Jesse DiCenso"
+          - "Rebecca Tomann"
+          - "Mathew Chow"
+          - "Tingting Zhao"
+          - "Hengyuan Shen"
+          - "Abdulrahman Aldossary"
+          - "Juan E. Arias-Martinez"
+          - "Nicola Bogo"
+          - "Simen Camps"
+          - "Arnab Chakraborty"
+          - "Meng-Fu Chen"
+          - "Adrian L. Dempwolff"
+          - "Aitor Díaz-Andrés"
+          - "Hieu Q. Dinh"
+          - "et al. (256 authors)"
+        publisher: "ChemRxiv"
+        releaseDate: 2026
+        url: https://doi.org/10.26434/chemrxiv.15013840/v1
+
       - title: "Ab Initio Auxiliary-Field Quantum Monte Carlo in the Thermodynamic Limit"
         authors:
           - "Jinghong Zhang"
