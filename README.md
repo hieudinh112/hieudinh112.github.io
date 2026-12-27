@@ -8,13 +8,13 @@ Source for https://hieudinh112.github.io/, built with [al-folio](https://github.
 | -------------------------------------------------------------------------- | -------------------------- |
 | Publications (Publications page and the selected papers on the About page) | `_bibliography/papers.bib` |
 | Bio and research summary                                                   | `_pages/about.md`          |
-| CV page                                                                    | `_data/cv.yml`             |
+| CV page (its publication list is built from `papers.bib` automatically)    | `_data/cv.yml`             |
 | Email, Google Scholar, ORCID, GitHub links                                 | `_data/socials.yml`        |
 | Site name, URL and features                                                | `_config.yml`              |
 
 ### Adding a paper
 
-Add a BibTeX entry to `_bibliography/papers.bib` and push. Useful extra fields:
+Add a BibTeX entry to `_bibliography/papers.bib` and push. It appears on the Publications page and the CV page (`_plugins/cv_publications_from_bib.rb` copies it into the CV at build time). Useful extra fields:
 
 - `abbr = {JCP}`: the badge next to the paper
 - `selected = {true}`: also show it on the About page
