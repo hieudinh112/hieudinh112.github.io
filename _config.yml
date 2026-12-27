@@ -6,8 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Hieu
 middle_name: Q.
 last_name: Dinh
-contact_note: >
-  Email is the best way to reach me.
+contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Hieu Q. Dinh is a Ph.D. student in the Lee Group at Harvard University developing efficient electronic structure methods for condensed-phase systems.
 footer_text:
