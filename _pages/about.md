@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. student · <a href='https://joonholeegroup.com/'>Lee Group</a> · Chemistry and Chemical Biology, Harvard University
+subtitle: Ph.D. student · Chemistry and Chemical Biology, Harvard University
 
 profile:
   align: right
