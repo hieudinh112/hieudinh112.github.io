@@ -2,7 +2,6 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Newest first. Built from _bibliography/papers.bib.
 nav: true
 nav_order: 2
 ---
