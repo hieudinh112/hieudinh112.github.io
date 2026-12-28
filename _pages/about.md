@@ -25,7 +25,7 @@ latest_posts:
 
 I'm a Ph.D. student in Chemistry and Chemical Biology at **Harvard University**, working with [Prof. Joonho Lee](https://joonholeegroup.com/). I develop efficient electronic structure methods to understand molecules and materials in the condensed phase.
 
-I'm interested in the connection between physical theory, numerical algorithms, and scientific software: how a better computational approach can make new questions about materials practical to explore. Before joining the Lee Group in December 2022, I earned my B.S. at **MIT**, where I worked with [Prof. Yogesh Surendranath](https://www.interphases.org/home/) on electrochemical systems.
+I'm interested in numerical algorithms and scientific software: how a better computational approach can make new questions about materials practical to explore. Before joining the Lee Group in December 2022, I earned my B.S. at **MIT**, where I worked with [Prof. Yogesh Surendranath](https://www.interphases.org/home/) on electrochemical systems.
 
 #### Research
 
