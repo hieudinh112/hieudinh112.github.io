@@ -26,6 +26,7 @@ latest_posts:
   .about-layout { display: flex; gap: 3rem; align-items: flex-start; margin-top: 1.5rem; }
   .about-side { flex: 0 0 15rem; }
   .about-main { flex: 1; min-width: 0; }
+  .about-main p { text-align: justify; hyphens: auto; }
   .about-photo { width: 12rem; height: 12rem; border-radius: 50%; border: 1px solid var(--global-divider-color); background: var(--global-bg-color); margin-bottom: 1.5rem; object-fit: cover; display: block; }
   .about-name { font-size: 1.6rem; font-weight: 400; margin: 0 0 0.5rem; }
   .about-subtitle { color: var(--global-text-color-light); margin-bottom: 1.25rem; }
