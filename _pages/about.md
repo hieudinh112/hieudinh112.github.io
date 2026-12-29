@@ -36,6 +36,10 @@ latest_posts:
   .about-links a { color: var(--global-text-color); }
   .about-links a:hover { color: var(--global-theme-color); }
   @media (max-width: 767px) { .about-layout { flex-direction: column; gap: 1.5rem; } .about-side { flex: none; } }
+  .about-email { position: relative; flex-wrap: wrap; }
+  .about-email-popup { position: absolute; top: 1.8rem; left: 0; z-index: 10; display: flex; align-items: center; gap: 0.6rem; white-space: nowrap; padding: 0.5rem 0.75rem; border: 1px solid var(--global-divider-color); border-radius: 0.4rem; background: var(--global-bg-color); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); }
+  .about-email-popup[hidden] { display: none; }
+  .about-email-popup button { font-size: 0.8rem; padding: 0.1rem 0.5rem; border: 1px solid var(--global-divider-color); border-radius: 0.3rem; background: transparent; color: var(--global-text-color); cursor: pointer; }
 </style>
 
 <div class="about-layout">
@@ -47,7 +51,12 @@ latest_posts:
   <p class="about-subtitle">Ph.D. student · Chemistry and Chemical Biology, Harvard University</p>
   <ul class="about-links">
     <li><i class="fa-solid fa-building-columns"></i> Harvard University</li>
-    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:%68%69%65%75%64%69%6E%68@%67.%68%61%72%76%61%72%64.%65%64%75">Email</a></li>
+    <li class="about-email"><i class="fa-solid fa-envelope"></i> <a href="mailto:%68%69%65%75%64%69%6E%68@%67.%68%61%72%76%61%72%64.%65%64%75" id="about-email-toggle" aria-expanded="false" aria-controls="about-email-popup">Email</a>
+      <div class="about-email-popup" id="about-email-popup" hidden>
+        <a id="about-email-address" href="mailto:%68%69%65%75%64%69%6E%68@%67.%68%61%72%76%61%72%64.%65%64%75"></a>
+        <button type="button" id="about-email-copy">Copy</button>
+      </div>
+    </li>
     <li><i class="ai ai-google-scholar"></i> <a href="https://scholar.google.com/citations?user=7Ek0Z5IAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
     <li><i class="ai ai-orcid"></i> <a href="https://orcid.org/0000-0003-1216-1234" target="_blank" rel="noopener">ORCID</a></li>
     <li><i class="fa-brands fa-github"></i> <a href="https://github.com/hieudinh112" target="_blank" rel="noopener">GitHub</a></li>
@@ -70,3 +79,34 @@ I'm interested in numerical algorithms and scientific software: how a better com
 
 </div>
 </div>
+
+<script>
+  (function () {
+    var toggle = document.getElementById("about-email-toggle");
+    var popup = document.getElementById("about-email-popup");
+    var address = document.getElementById("about-email-address");
+    var copy = document.getElementById("about-email-copy");
+    var email = decodeURIComponent(toggle.getAttribute("href").replace("mailto:", ""));
+    address.textContent = email;
+    function setOpen(open) {
+      popup.hidden = !open;
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    toggle.addEventListener("click", function (e) {
+      e.preventDefault();
+      setOpen(popup.hidden);
+    });
+    copy.addEventListener("click", function () {
+      navigator.clipboard.writeText(email).then(function () {
+        copy.textContent = "Copied";
+        setTimeout(function () { copy.textContent = "Copy"; }, 1500);
+      });
+    });
+    document.addEventListener("click", function (e) {
+      if (!popup.hidden && !e.target.closest(".about-email")) setOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") setOpen(false);
+    });
+  })();
+</script>
