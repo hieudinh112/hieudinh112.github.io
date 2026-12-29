@@ -9,7 +9,7 @@ profile:
   image: # add a photo as assets/img/prof_pic.jpg and set this to prof_pic.jpg
   image_circular: false # crops the image to make it circular
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # set to true to list papers marked as "selected={true}" on this page
 social: true # includes social icons at the bottom of the page
 
 announcements:
