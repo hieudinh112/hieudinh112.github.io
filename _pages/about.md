@@ -5,7 +5,7 @@ permalink: /
 subtitle: Ph.D. student · Chemistry and Chemical Biology, Harvard University
 
 # The name, subtitle and links are shown in the left column below (see the <aside> in the page body).
-# To add a photo, put it in assets/img/ and add an <img> at the top of that <aside>.
+# The empty circle at the top of that <aside> is a placeholder for a photo.
 
 selected_papers: false # set to true to list papers marked as "selected={true}" on this page
 social: false # the links are in the left column instead
@@ -26,6 +26,7 @@ latest_posts:
   .about-layout { display: flex; gap: 3rem; align-items: flex-start; margin-top: 1.5rem; }
   .about-side { flex: 0 0 15rem; }
   .about-main { flex: 1; min-width: 0; }
+  .about-photo { width: 12rem; height: 12rem; border-radius: 50%; border: 1px solid var(--global-divider-color); background: var(--global-bg-color); margin-bottom: 1.5rem; object-fit: cover; display: block; }
   .about-name { font-size: 1.6rem; font-weight: 400; margin: 0 0 0.5rem; }
   .about-subtitle { color: var(--global-text-color-light); margin-bottom: 1.25rem; }
   .about-links { list-style: none; padding: 0; margin: 0; }
@@ -38,6 +39,9 @@ latest_posts:
 
 <div class="about-layout">
 <aside class="about-side">
+  <!-- Photo placeholder: to add a photo, put it in assets/img/ and replace this div with
+       <img class="about-photo" src="/assets/img/prof_pic.jpg" alt="Hieu Q. Dinh"> -->
+  <div class="about-photo"></div>
   <h1 class="about-name">Hieu Q. Dinh</h1>
   <p class="about-subtitle">Ph.D. student · Chemistry and Chemical Biology, Harvard University</p>
   <ul class="about-links">
