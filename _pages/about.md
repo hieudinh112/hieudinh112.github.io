@@ -4,13 +4,11 @@ title: about
 permalink: /
 subtitle: Ph.D. student · Chemistry and Chemical Biology, Harvard University
 
-profile:
-  align: right
-  image: # add a photo as assets/img/prof_pic.jpg and set this to prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+# The name, subtitle and links are shown in the left column below (see the <aside> in the page body).
+# To add a photo, put it in assets/img/ and add an <img> at the top of that <aside>.
 
 selected_papers: false # set to true to list papers marked as "selected={true}" on this page
-social: true # includes social icons at the bottom of the page
+social: false # the links are in the left column instead
 
 announcements:
   enabled: false # includes a list of news items
@@ -23,6 +21,35 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+<style>
+  .post-header { display: none; }
+  .about-layout { display: flex; gap: 3rem; align-items: flex-start; margin-top: 1.5rem; }
+  .about-side { flex: 0 0 15rem; }
+  .about-main { flex: 1; min-width: 0; }
+  .about-name { font-size: 1.6rem; font-weight: 400; margin: 0 0 0.5rem; }
+  .about-subtitle { color: var(--global-text-color-light); margin-bottom: 1.25rem; }
+  .about-links { list-style: none; padding: 0; margin: 0; }
+  .about-links li { margin: 0.5rem 0; display: flex; align-items: center; gap: 0.75rem; }
+  .about-links i { width: 1.1rem; text-align: center; color: var(--global-text-color); }
+  .about-links a { color: var(--global-text-color); }
+  .about-links a:hover { color: var(--global-theme-color); }
+  @media (max-width: 767px) { .about-layout { flex-direction: column; gap: 1.5rem; } .about-side { flex: none; } }
+</style>
+
+<div class="about-layout">
+<aside class="about-side">
+  <h1 class="about-name">Hieu Q. Dinh</h1>
+  <p class="about-subtitle">Ph.D. student · Chemistry and Chemical Biology, Harvard University</p>
+  <ul class="about-links">
+    <li><i class="fa-solid fa-building-columns"></i> Harvard University</li>
+    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:%68%69%65%75%64%69%6E%68@%67.%68%61%72%76%61%72%64.%65%64%75">Email</a></li>
+    <li><i class="ai ai-google-scholar"></i> <a href="https://scholar.google.com/citations?user=7Ek0Z5IAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+    <li><i class="ai ai-orcid"></i> <a href="https://orcid.org/0000-0003-1216-1234" target="_blank" rel="noopener">ORCID</a></li>
+    <li><i class="fa-brands fa-github"></i> <a href="https://github.com/hieudinh112" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
+</aside>
+<div class="about-main" markdown="1">
+
 I'm a Ph.D. student in Chemistry and Chemical Biology at **Harvard University**, working with [Prof. Joonho Lee](https://joonholeegroup.com/). I develop efficient electronic structure methods to understand molecules and materials in the condensed phase.
 
 I'm interested in numerical algorithms and scientific software: how a better computational approach can make new questions about materials practical to explore. Before joining the Lee Group in December 2022, I earned my B.S. at **MIT**, where I worked with [Prof. Yogesh Surendranath](https://www.interphases.org/home/) on electrochemical systems.
@@ -34,3 +61,6 @@ I'm interested in numerical algorithms and scientific software: how a better com
 **Coulomb and integral algorithms.** Combining range separation, density fitting, Fourier transforms, and integral screening to accelerate all-electron periodic calculations.
 
 **Correlated materials.** Collaborating on many-body methods and energy decomposition to connect electronic structure with the properties and interactions of solids.
+
+</div>
+</div>
