@@ -51,6 +51,7 @@ latest_posts:
     <li><i class="ai ai-google-scholar"></i> <a href="https://scholar.google.com/citations?user=7Ek0Z5IAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
     <li><i class="ai ai-orcid"></i> <a href="https://orcid.org/0000-0003-1216-1234" target="_blank" rel="noopener">ORCID</a></li>
     <li><i class="fa-brands fa-github"></i> <a href="https://github.com/hieudinh112" target="_blank" rel="noopener">GitHub</a></li>
+    <li><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/hieu-d-05a7b7192/" target="_blank" rel="noopener">LinkedIn</a></li>
   </ul>
 </aside>
 <div class="about-main" markdown="1">
