@@ -5,7 +5,7 @@ permalink: /
 subtitle: Ph.D. student · Chemistry and Chemical Biology, Harvard University
 
 # The name, subtitle and links are shown in the left column below (see the <aside> in the page body).
-# The empty circle at the top of that <aside> is a placeholder for a photo.
+# The profile photo at the top of that <aside> is photo/Hieu_Dinh_profile.jpg.
 
 selected_papers: false # set to true to list papers marked as "selected={true}" on this page
 social: false # the links are in the left column instead
@@ -44,9 +44,8 @@ latest_posts:
 
 <div class="about-layout">
 <aside class="about-side">
-  <!-- Photo placeholder: to add a photo, put it in assets/img/ and replace this div with
-       <img class="about-photo" src="/assets/img/prof_pic.jpg" alt="Hieu Q. Dinh"> -->
-  <div class="about-photo"></div>
+  <!-- Profile photo: photo/Hieu_Dinh_profile.jpg is photo/Hieu_Dinh.png with the black side bars cropped off and resized for the web. -->
+  <img class="about-photo" src="/photo/Hieu_Dinh_profile.jpg" alt="Hieu Q. Dinh">
   <h1 class="about-name">Hieu Q. Dinh</h1>
   <p class="about-subtitle">Ph.D. student · Chemistry and Chemical Biology, Harvard University</p>
   <ul class="about-links">
