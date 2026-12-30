@@ -1,0 +1,1 @@
+determineThemeSetting=()=>{const e=localStorage.getItem("theme");return"dark"==e||"light"==e?e:window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"},toggleThemeSetting=()=>{setThemeSetting("dark"==determineThemeSetting()?"light":"dark")},document.documentElement.setAttribute("data-theme-setting",determineThemeSetting()),applyTheme();
