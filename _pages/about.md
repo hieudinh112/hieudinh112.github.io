@@ -64,10 +64,10 @@ latest_posts:
 </aside>
 <div class="about-main" markdown="1">
 
-I'm a Ph.D. student in Chemistry and Chemical Biology at Harvard University, working with [Prof. Joonho Lee](https://joonholeegroup.com/). I develop efficient electronic structure methods to understand molecules and materials in the condensed phase.
+I'm a Ph.D. student in Chemistry and Chemical Biology at Harvard University, working with [Prof. Joonho Lee](https://joonholeegroup.com/) on periodic electronic structure methods.
 
 
-Before coming to Harvard University, I obtained my B.S. in Computer Science and Chemistry at the Massachusetts Institute of Technology (MIT). There, I work with [Prof. Yogesh Surendranath](https://www.interphases.org/home/) on investigating the electrochemical behavior of bipolar membranes.
+Before coming to Harvard University, I obtained my B.S. in Computer Science and Chemistry at the Massachusetts Institute of Technology (MIT). There, I worked with [Prof. Yogesh Surendranath](https://www.interphases.org/home/) on investigating the electrochemical behavior of bipolar membranes.
 
 #### Research
 
