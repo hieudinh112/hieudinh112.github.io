@@ -65,7 +65,7 @@ latest_posts:
 <div class="about-main" markdown="1">
 
 I'm a Ph.D. student in Chemistry and Chemical Biology at Harvard University, working with [Prof. Joonho Lee](https://joonholeegroup.com/) on periodic electronic structure methods.
-My research focuses on numerical methods, software engineering, and scientific computing to enable chemical simulation at various scales.  
+My research focuses on numerical methods, software engineering, and scientific computing to enable chemical simulations that were previously inaccessiable.
 Currently focusing on enabling fast and efficient hybrid Density Functional Theory (DFT) and Density Functional Perturbation Theory (DFPT) for condesned-phase simulation at the thermodynamic limit within the all-electron Gaussian basis framework. 
 
 Before coming to Harvard University, I obtained my B.S. in Computer Science and Chemistry at the Massachusetts Institute of Technology (MIT). There, I worked with [Prof. Yogesh Surendranath](https://www.interphases.org/home/) on investigating the electrochemical behavior of bipolar membranes.
